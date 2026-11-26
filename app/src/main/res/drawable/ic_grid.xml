@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 4 маленьких кубика, сложенных в квадрат, с зазором между ними -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M5.20,3.00h3.20a2.2,2.2 0,0 1,2.2,2.2v3.20a2.2,2.2 0,0 1,-2.2,2.2h-3.20a2.2,2.2 0,0 1,-2.2,-2.2v-3.20a2.2,2.2 0,0 1,2.2,-2.2z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M15.60,3.00h3.20a2.2,2.2 0,0 1,2.2,2.2v3.20a2.2,2.2 0,0 1,-2.2,2.2h-3.20a2.2,2.2 0,0 1,-2.2,-2.2v-3.20a2.2,2.2 0,0 1,2.2,-2.2z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M5.20,13.40h3.20a2.2,2.2 0,0 1,2.2,2.2v3.20a2.2,2.2 0,0 1,-2.2,2.2h-3.20a2.2,2.2 0,0 1,-2.2,-2.2v-3.20a2.2,2.2 0,0 1,2.2,-2.2z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M15.60,13.40h3.20a2.2,2.2 0,0 1,2.2,2.2v3.20a2.2,2.2 0,0 1,-2.2,2.2h-3.20a2.2,2.2 0,0 1,-2.2,-2.2v-3.20a2.2,2.2 0,0 1,2.2,-2.2z" />
+</vector>

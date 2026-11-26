@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Кастомные настройки: три ползунка, контурные линии (в стиле «Изменение профиля» и «Уведомления») -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Линии ползунков с разрывами под ручки -->
+    <path
+        android:pathData="M3.5,6H13.75M18.25,6H20.5M3.5,12H5.75M10.25,12H20.5M3.5,18H11.75M16.25,18H20.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+    <!-- Ручки -->
+    <path
+        android:pathData="M18,6A2,2 0,1 1,14,6A2,2 0,1 1,18,6ZM10,12A2,2 0,1 1,6,12A2,2 0,1 1,10,12ZM16,18A2,2 0,1 1,12,18A2,2 0,1 1,16,18Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5" />
+</vector>

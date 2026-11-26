@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Номер телефона: трубка, контурные линии -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M5.3,4.2H8.2C8.6,4.2 8.9,4.4 9,4.8L9.9,8.2C10,8.6 9.9,9 9.6,9.2L7.9,10.5C9,13 11,15 13.5,16.1L14.8,14.4C15,14.1 15.4,14 15.8,14.1L19.2,15C19.6,15.1 19.8,15.4 19.8,15.8V18.7C19.8,19.4 19.2,20 18.5,19.9C10.8,19.5 4.5,13.2 4.1,5.5C4,4.8 4.6,4.2 5.3,4.2Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

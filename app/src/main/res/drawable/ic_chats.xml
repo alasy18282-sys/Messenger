@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Чаты: два облачка сообщений (по присланному значку) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Большое облачко -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M4.91,4.11H15.19A2.69,2.69 0,0 1,17.88 6.8V12.31A2.69,2.69 0,0 1,15.19 15H8.29L4.11,17.33L4.6,15Q2.22,15 2.22,12.31V6.8A2.69,2.69 0,0 1,4.91 4.11Z" />
+    <!-- Строчки текста -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M5.84,8.16H14.27M5.84,11.24H11.86" />
+    <!-- Облачко сзади -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M19.17,7.96H19.77A2.09,2.09 0,0 1,21.86 10.05V15.2Q21.86,17 20.3,17.2L20.9,19.9L16.38,17.69H11Q9.9,17.69 9.25,16.9" />
+</vector>
