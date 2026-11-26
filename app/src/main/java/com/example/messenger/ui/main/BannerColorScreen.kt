@@ -496,14 +496,18 @@ private fun ColorCircle(
             .clickable(interactionSource = interaction, indication = null, onClick = onClick),
     ) {
         val r = this.size.minDimension / 2f
+        // Размеры холста снимаем заранее: внутри Path().apply { } имя `size`
+        // перекрывается параметром функции ColorCircle(size: Dp), и size.width не резолвится.
+        val w = this.size.width
+        val h = this.size.height
         val circle = Path().apply { addOval(androidx.compose.ui.geometry.Rect(center, r)) }
         clipPath(circle) {
             drawRect(first)
             if (two) {
                 val tri = Path().apply {
-                    moveTo(size.width, 0f)
-                    lineTo(size.width, size.height)
-                    lineTo(0f, size.height)
+                    moveTo(w, 0f)
+                    lineTo(w, h)
+                    lineTo(0f, h)
                     close()
                 }
                 drawPath(tri, second)
